@@ -1,0 +1,8 @@
+/dist/
+/.cache/
+/.manifest
+/CONTRIBUTION.md
+*.rpm
+*.deb
+*.tar.gz
+*.tar.zst
